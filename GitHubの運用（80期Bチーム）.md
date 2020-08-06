@@ -1,1 +1,4 @@
-Welcome to the fleamarket_sample_80b wiki!
+## ブランチの定義
+1. master : 公開するものを置くブランチ
+2. development: 開発中のものを置くブランチ
+3. feature-MMDD-(作業箇所)-（作業内容）　← これが普段の作業ブランチ
