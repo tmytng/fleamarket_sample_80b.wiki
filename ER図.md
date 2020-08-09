@@ -1,1 +1,1 @@
-<img width="831" alt="techcamp_80b_er" src="https://user-images.githubusercontent.com/67727881/89695979-dc9b5580-d950-11ea-9ba5-925bf917b8e1.png">
+<img width="833" alt="erzu" src="https://user-images.githubusercontent.com/67988609/89728341-9d135d00-da67-11ea-8e62-84dda85b9f8a.png">
